@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BackgroundJobDemo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+84c088164d3112f1840e3b9d0832769b77a18b3e")]
 [assembly: System.Reflection.AssemblyProductAttribute("BackgroundJobDemo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BackgroundJobDemo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
